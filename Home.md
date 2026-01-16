@@ -1,1 +1,1 @@
-Welcome to the oficial-webpage wiki!
+Esse é o Lar do wiki do xiaomi redmi note 7
