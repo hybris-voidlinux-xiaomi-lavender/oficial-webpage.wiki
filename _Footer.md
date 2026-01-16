@@ -1,0 +1,1 @@
+<h1>2026 hybris-voidlinux. © ,Todos os Direitos Reservados</h1>
